@@ -1,0 +1,36 @@
+*{box-sizing:border-box}
+:root{
+  --bg:#0b0f1a; --card:#101828; --muted:#9ba3af; --text:#e5e7eb; --accent:#38bdf8; --accent-2:#22d3ee;
+  --ok:#34d399; --warn:#fbbf24; --danger:#f87171;
+}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font-family:Inter,system-ui,Arial}
+a{color:var(--accent);text-decoration:none}
+.rx-header{display:flex;align-items:center;gap:14px;padding:16px 16px 8px;border-bottom:1px solid rgba(255,255,255,.06)}
+.rx-logo{width:44px;height:44px;border-radius:12px;box-shadow:0 8px 24px rgba(56,189,248,.25)}
+.rx-title h1{margin:0;font-size:18px}
+.rx-subtitle{margin:4px 0 0;color:var(--muted);font-size:12px}
+.rx-container{padding:16px;display:grid;gap:14px}
+.rx-card{background:var(--card);border-radius:16px;padding:16px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.rx-row{display:flex;gap:10px;flex-wrap:wrap}
+.rx-col{flex:1;min-width:220px}
+.rx-btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.08);cursor:pointer;font-weight:600}
+.rx-btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#00111a;border:none}
+.rx-btn.muted{background:transparent;color:var(--text)}
+.rx-btn.block{width:100%}
+.rx-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rx-tile{background:#0f172a;border:1px solid rgba(255,255,255,.06);border-radius:14px;padding:14px}
+.rx-tile h4{margin:0 0 6px;font-size:14px}
+.rx-price{font-size:22px;font-weight:700;margin:4px 0}
+.rx-muted{color:var(--muted);font-size:12px}
+.selector{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px}
+.selector .opt{padding:8px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.1);cursor:pointer}
+.selector .opt.active{background:rgba(56,189,248,.12);border-color:var(--accent)}
+.skeleton{background:#0e1628;border-radius:10px;position:relative;overflow:hidden}
+.skeleton::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.08),transparent);animation:sh 1.3s infinite}
+.skeleton-title{height:22px;width:60%}
+.skeleton-line{height:14px;margin-top:10px}
+@keyframes sh{to{transform:translateX(100%)}}
+.rx-footer{padding:18px;text-align:center;color:var(--muted);font-size:12px;border-top:1px solid rgba(255,255,255,.06)}
+.badge{display:inline-block;padding:4px 8px;border-radius:999px;font-size:11px;background:rgba(52,211,153,.15);color:var(--ok)}
+.warn{background:rgba(251,191,36,.15);color:var(--warn)}
+.danger{background:rgba(248,113,113,.15);color:var(--danger)}
